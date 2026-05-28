@@ -1,19 +1,12 @@
-### 🧑‍💻 Về tôi (About Me)
-
-Tôi là một lập trình viên Front-End đam mê sáng tạo ra những giao diện trực quan và hoàn hảo đến từng pixel. Hiện là sinh viên công nghệ thông tin năm 3 tại **Đại học FPT**, tôi đang rèn luyện chuyên sâu về **React** đồng thời tìm hiểu kiến trúc **Node.js** để xây dựng bộ kỹ năng Full-Stack. 
-
-Sắp tới vào tháng 9/2026, tôi sẽ bắt đầu hành trình mới với vai trò Thực tập sinh Kỹ sư phần mềm tại **FPT Software (Manila, Philippines)** 🇵🇭. Mục tiêu của tôi là liên tục học hỏi các design pattern hiện đại, tối ưu hóa trải nghiệm người dùng và đóng góp vào các dự án web có sức ảnh hưởng.
-
-### 📭 Liên hệ & Kết nối
-
-Hãy thoải mái kết nối với tôi để trao đổi về công nghệ, các dự án React hoặc chia sẻ về cuộc sống!
-
-- 📧 **Email:** johntran.otc@gmail.com
-- 💼 **LinkedIn:** [Dán link LinkedIn của bạn vào đây]
-- ⚡ **Fun fact:** Khi không bận fix bug, tôi chắc hẳn đang ủ mưu cho trò trêu chọc vô hại tiếp theo với hội bạn thân của mình! 👻
-
-### 🛠️ Bộ công nghệ (Tech Stack)
-
+### About Me
+I am a Front-End Developer with a strong passion for crafting intuitive and pixel-perfect user interfaces. Currently a 3rd-year IT student at **FPT University**, I am mastering **React** while actively exploring **Node.js** architectures to build a solid Full-Stack skill set.
+In September 2026, I will be embarking on a new journey as an incoming Software Engineering Intern at **FPT Software (Manila, Philippines)**. My goal is to continuously learn modern design patterns, optimize user experiences, and contribute to impactful web projects.
+### Contact & Connect
+Feel free to reach out to connect, collaborate on React projects, or just chat about technology!
+- **Email:** johntran.otc@gmail.com
+- **LinkedIn:** [Updating soon...]
+- **Fun fact:** When I'm not debugging, I'm probably plotting the next harmless prank on my friend group.
+### Tech Stack
 - **Front-End:** HTML5, CSS3, JavaScript (ES6+), React
 - **Backend:** Node.js, Express.js
-- **Công cụ:** Git, VS Code, Figma
+- **Tools:** Git, VS Code, Figma, Stitch, etc.
